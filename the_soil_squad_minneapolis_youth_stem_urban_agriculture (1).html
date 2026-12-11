@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Soil Squad | Protect the Dirt. Feed the Town. — Minneapolis</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            soil: {
+              900: '#1B3B2B',
+              800: '#244D38',
+              700: '#2F6248',
+              100: '#E7EFEA',
+            },
+            cedar: {
+              600: '#9E5625',
+              500: '#B86B35',
+              400: '#D28752',
+              100: '#F7ECE4',
+            },
+            sprout: {
+              600: '#3D9140',
+              500: '#4CAF50',
+              400: '#7CB342',
+              100: '#EDF7ED',
+            },
+            harvest: {
+              500: '#F4B400',
+              400: '#F8C63D',
+              100: '#FEF7E0',
+            },
+            cream: '#FAF8F3',
+          },
+          fontFamily: {
+            display: ['Fredoka', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FAF8F3;
+      color: #1B3B2B;
+      font-family: 'Inter', sans-serif;
+    }
+    h1, h2, h3, .font-display {
+      font-family: 'Fredoka', sans-serif;
+    }
+    .botanical-grid {
+      background-image: radial-gradient(rgba(27, 59, 43, 0.08) 1.5px, transparent 1.5px);
+      background-size: 24px 24px;
+    }
+    .cedar-grain {
+      background: repeating-linear-gradient(
+        90deg,
+        #B86B35 0px,
+        #AE622E 18px,
+        #C1743E 36px,
+        #B86B35 54px
+      );
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 9999px;
+      background: #F4B400;
+      border: 3px solid #1B3B2B;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-harvest-400 selection:text-soil-900">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur border-b border-soil-900/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <div class="w-10 h-10 rounded-xl bg-soil-900 text-harvest-500 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+          <!-- Custom SVG Seedling + Shield Emblem -->
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            <path d="M12 16v-5" stroke="#7CB342" />
+            <path d="M12 11c0-2.5 2-4 4.5-4 0 2.5-1.5 4-4.5 4z" fill="#7CB342" stroke="#7CB342" />
+            <path d="M12 13c0-2-1.8-3.2-4-3.2 0 2 1.2 3.2 4 3.2z" fill="#F4B400" stroke="#F4B400" />
+          </svg>
+        </div>
+        <div>
+          <span class="font-display text-xl font-bold tracking-tight text-soil-900 block leading-none">The Soil Squad</span>
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-cedar-600">Minneapolis • Zone 4b/5a</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-soil-800">
+        <a href="#youth-zone" class="hover:text-cedar-500 transition-colors">Youth & Families</a>
+        <a href="#zero-waste" class="hover:text-cedar-500 transition-colors">Zero-Waste Loop</a>
+        <a href="#partner-hub" class="hover:text-cedar-500 transition-colors">Sponsors & Partners</a>
+      </nav>
+
+      <button onclick="openModal('general')" class="px-4 py-2.5 rounded-xl bg-soil-900 hover:bg-soil-800 text-cream font-semibold text-sm shadow-sm transition-all active:scale-95">
+        Join 2027 Season
+      </button>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION -->
+  <section id="top" class="relative overflow-hidden bg-soil-900 text-cream pt-12 pb-16 sm:pt-16 sm:pb-24">
+    <!-- Subtle Decorative Background Circles -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-sprout-500/10 blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 rounded-full bg-cedar-500/15 blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-soil-800 border border-sprout-400/30 text-sprout-400 text-xs sm:text-sm font-semibold">
+            <span class="w-2 h-2 rounded-full bg-harvest-500 animate-pulse"></span>
+            Launching Spring & Summer 2027 • 2 Minneapolis Neighborhood Sites
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.08] tracking-tight">
+            Protect the Dirt. <br />
+            <span class="text-harvest-500">Feed the Town.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-cream/90 max-w-2xl leading-relaxed">
+            A 16-week hands-on STEM, urban agriculture, and food-justice adventure where <strong class="text-white">30–40 Minneapolis youth scholars (Grades 3–8)</strong> and <strong class="text-harvest-400">paid teen interns</strong> build raised cedar gardens, run soil and worm labs, and harvest <strong class="text-white">300+ lbs of fresh produce</strong> with zero waste.
+          </p>
+
+          <!-- Dual CTAs -->
+          <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+            <a href="#youth-zone" class="px-6 py-4 rounded-2xl bg-harvest-500 hover:bg-harvest-400 text-soil-900 font-bold text-base text-center shadow-lg shadow-black/20 transition-all flex items-center justify-center gap-2">
+              <span>I'm a Youth / Family</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
+            </a>
+            <a href="#partner-hub" class="px-6 py-4 rounded-2xl bg-cedar-500 hover:bg-cedar-400 text-white font-bold text-base text-center shadow-lg shadow-black/20 transition-all flex items-center justify-center gap-2">
+              <span>Partner / Sponsor With Us</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Visual Mission Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-soil-800/90 border border-cream/15 rounded-3xl p-6 sm:p-7 shadow-2xl space-y-5">
+            <div class="flex items-center justify-between border-b border-cream/10 pb-4">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-sprout-400 font-bold">2027 Mission Blueprint</p>
+                <h2 class="text-xl font-bold text-white">Twin Cities Urban Farm Labs</h2>
+              </div>
+              <span class="px-3 py-1 rounded-xl bg-harvest-500/20 text-harvest-400 text-xs font-bold">USDA Zone 4b/5a</span>
+            </div>
+
+            <div class="space-y-3.5 text-sm">
+              <div class="flex items-start gap-3 bg-soil-900/60 p-3.5 rounded-2xl">
+                <span class="text-xl" aria-hidden="true">🌱</span>
+                <div>
+                  <p class="font-bold text-white">8 Untreated Cedar Raised Beds</p>
+                  <p class="text-cream/75 text-xs">Four 4'×8' beds per site filled with UMN lead-tested organic soil & compost.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3 bg-soil-900/60 p-3.5 rounded-2xl">
+                <span class="text-xl" aria-hidden="true">🪱</span>
+                <div>
+                  <p class="font-bold text-white">Applied STEM & Vermicompost Labs</p>
+                  <p class="text-cream/75 text-xs">Red-wiggler worm towers, 55-gal rain-barrel drip irrigation, and pollinator tracking.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3 bg-soil-900/60 p-3.5 rounded-2xl">
+                <span class="text-xl" aria-hidden="true">🧺</span>
+                <div>
+                  <p class="font-bold text-white">100% Zero-Waste Harvest Loop</p>
+                  <p class="text-cream/75 text-xs">Scholars taste on site, run a sliding-scale farm stand, and donate the rest to local food shelves.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Impact Snapshot Strip -->
+      <div class="mt-12 pt-8 border-t border-cream/15 grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-soil-800/70 rounded-2xl p-4 border border-cream/10">
+          <p class="font-display text-2xl sm:text-3xl font-bold text-harvest-500">2 Sites</p>
+          <p class="text-xs sm:text-sm text-cream/80 font-medium">Minneapolis Neighborhood Hosts</p>
+        </div>
+        <div class="bg-soil-800/70 rounded-2xl p-4 border border-cream/10">
+          <p class="font-display text-2xl sm:text-3xl font-bold text-sprout-400">30–40</p>
+          <p class="text-xs sm:text-sm text-cream/80 font-medium">Youth Scholars (Grades 3–8)</p>
+        </div>
+        <div class="bg-soil-800/70 rounded-2xl p-4 border border-cream/10">
+          <p class="font-display text-2xl sm:text-3xl font-bold text-cedar-400">300+ lbs</p>
+          <p class="text-xs sm:text-sm text-cream/80 font-medium">Zero-Waste Fresh Harvest</p>
+        </div>
+        <div class="bg-soil-800/70 rounded-2xl p-4 border border-cream/10">
+          <p class="font-display text-2xl sm:text-3xl font-bold text-white">16 Weeks</p>
+          <p class="text-xs sm:text-sm text-cream/80 font-medium">8 Wks Spring + 8 Wks Summer</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. INTERACTIVE YOUTH & FAMILY ZONE -->
+  <section id="youth-zone" class="py-16 sm:py-24 botanical-grid">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-12">
+      <div class="max-w-3xl">
+        <span class="inline-block px-3 py-1 rounded-full bg-sprout-100 text-sprout-600 text-xs font-bold uppercase tracking-wider mb-3">
+          For Scholars (Grades 3–8) & Paid Teen Interns (Ages 14–21)
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-soil-900">Find Your Squad Role</h2>
+        <p class="mt-3 text-soil-800/85 text-base sm:text-lg leading-relaxed">
+          No one gardens alone! Middle school leaders (<strong class="text-soil-900">Grades 6–8</strong>) team up in cross-age buddy pairs with elementary explorers (<strong class="text-soil-900">Grades 3–5</strong>), guided by adult STEM educators and <strong class="text-cedar-600">paid Minneapolis teen interns ($17.02/hr)</strong>.
+        </p>
+      </div>
+
+      <!-- Interactive Role Matcher Card -->
+      <div class="bg-white rounded-3xl shadow-xl border border-soil-900/10 overflow-hidden">
+        <div class="grid lg:grid-cols-12">
+          <!-- Left: Interest Selector -->
+          <div class="lg:col-span-7 p-6 sm:p-8 space-y-6">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-cedar-600">Step 1 • Pick Your Grade Group</p>
+              <div class="mt-2.5 grid grid-cols-3 gap-2.5" id="grade-selector">
+                <button type="button" onclick="selectGrade('elem')" data-grade="elem" class="grade-btn px-3 py-3 rounded-2xl border-2 border-soil-900 bg-soil-900 text-white font-bold text-xs sm:text-sm transition-all">
+                  Grades 3–5<br /><span class="font-normal text-[11px] opacity-85">Junior Crew</span>
+                </button>
+                <button type="button" onclick="selectGrade('mid')" data-grade="mid" class="grade-btn px-3 py-3 rounded-2xl border-2 border-soil-900/15 bg-cream text-soil-900 font-bold text-xs sm:text-sm hover:border-soil-900/40 transition-all">
+                  Grades 6–8<br /><span class="font-normal text-[11px] opacity-75">Senior Crew</span>
+                </button>
+                <button type="button" onclick="selectGrade('teen')" data-grade="teen" class="grade-btn px-3 py-3 rounded-2xl border-2 border-soil-900/15 bg-cream text-soil-900 font-bold text-xs sm:text-sm hover:border-soil-900/40 transition-all">
+                  Ages 14–21<br /><span class="font-normal text-[11px] text-cedar-600 font-semibold">Paid Intern ($17.02/hr)</span>
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-cedar-600">Step 2 • What Excites You Most?</p>
+              <div class="mt-2.5 grid sm:grid-cols-2 gap-3" id="interest-selector">
+                <button type="button" onclick="selectInterest('water')" data-interest="water" class="interest-btn text-left p-4 rounded-2xl border-2 border-sprout-500 bg-sprout-100/70 transition-all">
+                  <div class="flex items-center gap-2.5 font-bold text-soil-900">
+                    <span class="text-xl">💧</span>
+                    <span>Building & Drip Irrigation</span>
+                  </div>
+                  <p class="text-xs text-soil-800/80 mt-1">Rain barrels, water-flow engineering, and cedar bed construction.</p>
+                </button>
+
+                <button type="button" onclick="selectInterest('worms')" data-interest="worms" class="interest-btn text-left p-4 rounded-2xl border-2 border-soil-900/10 bg-cream/60 hover:border-soil-900/30 transition-all">
+                  <div class="flex items-center gap-2.5 font-bold text-soil-900">
+                    <span class="text-xl">🪱</span>
+                    <span>Worms & Soil Microbes</span>
+                  </div>
+                  <p class="text-xs text-soil-800/80 mt-1">Red-wiggler worm labs, pH testing, and beneficial bugs.</p>
+                </button>
+
+                <button type="button" onclick="selectInterest('stand')" data-interest="stand" class="interest-btn text-left p-4 rounded-2xl border-2 border-soil-900/10 bg-cream/60 hover:border-soil-900/30 transition-all">
+                  <div class="flex items-center gap-2.5 font-bold text-soil-900">
+                    <span class="text-xl">⚖️</span>
+                    <span>Farm Stand & Harvest Math</span>
+                  </div>
+                  <p class="text-xs text-soil-800/80 mt-1">Weighing produce, running the neighborhood stand, and recipe cards.</p>
+                </button>
+
+                <button type="button" onclick="selectInterest('lead')" data-interest="lead" class="interest-btn text-left p-4 rounded-2xl border-2 border-soil-900/10 bg-cream/60 hover:border-soil-900/30 transition-all">
+                  <div class="flex items-center gap-2.5 font-bold text-soil-900">
+                    <span class="text-xl">🧭</span>
+                    <span>Leading a Buddy Team</span>
+                  </div>
+                  <p class="text-xs text-soil-800/80 mt-1">Tool safety captains, garden planning, and food-shelf deliveries.</p>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Generated Official Squad Badge -->
+          <div class="lg:col-span-5 bg-soil-900 text-cream p-6 sm:p-8 flex flex-col justify-between">
+            <div id="role-badge-card" class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="px-3 py-1 rounded-full bg-harvest-500 text-soil-900 text-xs font-extrabold uppercase tracking-wider">Official Squad Match</span>
+                <span id="role-grade-tag" class="text-xs font-semibold text-sprout-400">Grades 3–5 Track</span>
+              </div>
+
+              <div class="flex items-center gap-4 pt-2">
+                <div id="role-icon" class="w-16 h-16 rounded-2xl bg-soil-800 border-2 border-harvest-500 flex items-center justify-center text-3xl shadow-inner">
+                  💧
+                </div>
+                <div>
+                  <h3 id="role-title" class="text-2xl font-bold text-white">Hydro Field Researcher</h3>
+                  <p id="role-buddy" class="text-xs text-cream/75">Paired with a Grade 6–8 Lead Water Engineer</p>
+                </div>
+              </div>
+
+              <div class="bg-soil-800/90 rounded-2xl p-4 border border-cream/10 space-y-2">
+                <p class="text-xs font-bold uppercase tracking-wider text-harvest-400">Sample Weekly Mission</p>
+                <p id="role-mission" class="text-sm text-cream/90 leading-relaxed">
+                  Measure inches of rainfall collected in the 55-gallon barrel, test water clarity, and check gravity-drip lines before afternoon watering.
+                </p>
+              </div>
+
+              <div class="flex flex-wrap gap-2 pt-1" id="role-skills">
+                <span class="px-2.5 py-1 rounded-lg bg-soil-800 text-xs font-medium text-sprout-400">Rain Catchment</span>
+                <span class="px-2.5 py-1 rounded-lg bg-soil-800 text-xs font-medium text-sprout-400">Water Conservation</span>
+                <span class="px-2.5 py-1 rounded-lg bg-soil-800 text-xs font-medium text-sprout-400">Buddy Teamwork</span>
+              </div>
+            </div>
+
+            <div class="pt-6 mt-6 border-t border-cream/15">
+              <button id="role-cta-btn" onclick="openModal('youth')" class="w-full py-3.5 px-5 rounded-2xl bg-sprout-500 hover:bg-sprout-400 text-soil-900 font-bold text-sm transition-all shadow-md">
+                Save My Spot for Spring/Summer 2027 →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive 16-Week Adventure Timeline -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-md border border-soil-900/10 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h3 class="text-2xl font-bold text-soil-900">16-Week Growing Adventure</h3>
+            <p class="text-sm text-soil-800/80">Toggle between spring afterschool prep and summer harvest & farm-stand weeks.</p>
+          </div>
+          <div class="inline-flex p-1.5 rounded-2xl bg-cream border border-soil-900/10 self-start">
+            <button type="button" onclick="toggleSeason('spring')" id="btn-spring" class="px-4 py-2 rounded-xl bg-soil-900 text-white font-bold text-xs sm:text-sm transition-all">
+              Weeks 1–8: Spring Prep
+            </button>
+            <button type="button" onclick="toggleSeason('summer')" id="btn-summer" class="px-4 py-2 rounded-xl text-soil-800 font-bold text-xs sm:text-sm hover:text-soil-900 transition-all">
+              Weeks 9–16: Summer Harvest
+            </button>
+          </div>
+        </div>
+
+        <div id="timeline-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. ZERO-WASTE HARVEST LOOP VISUALIZER -->
+  <section id="zero-waste" class="py-16 sm:py-24 bg-soil-900 text-cream">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10">
+      <div class="text-center max-w-3xl mx-auto space-y-3">
+        <span class="inline-block px-3 py-1 rounded-full bg-harvest-500/20 text-harvest-400 text-xs font-bold uppercase tracking-wider">
+          Circular Food Justice • 0% Post-Harvest Spoilage
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-bold">The Zero-Waste Harvest Loop</h2>
+        <p class="text-cream/85 text-base sm:text-lg">
+          Every single ounce grown across our two Minneapolis sites feeds people—never landfills. Slide the harvest scale below to see how our weekly crop flows from bed to table.
+        </p>
+      </div>
+
+      <!-- Interactive Harvest Slider Control -->
+      <div class="max-w-2xl mx-auto bg-soil-800 rounded-3xl p-6 border border-cream/15 space-y-4">
+        <div class="flex items-center justify-between">
+          <label for="harvest-slider" class="text-sm font-bold text-cream/90">Simulated Season Harvest (2 Sites):</label>
+          <span class="px-3.5 py-1 rounded-xl bg-harvest-500 text-soil-900 font-display text-xl font-bold">
+            <span id="harvest-lbs-display">320</span> lbs
+          </span>
+        </div>
+        <input id="harvest-slider" type="range" min="150" max="500" step="10" value="320" oninput="updateHarvestLoop(this.value)" class="w-full h-3 bg-soil-900 rounded-lg appearance-none cursor-pointer" />
+        <div class="flex justify-between text-xs text-cream/60 font-medium">
+          <span>150 lbs (1-Site Baseline)</span>
+          <span class="text-harvest-400 font-bold">300+ lbs (2-Site Target)</span>
+          <span>500 lbs (Peak Yield)</span>
+        </div>
+      </div>
+
+      <!-- 3-Step Flow Cards -->
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Step 1 -->
+        <div class="bg-soil-800/90 rounded-3xl p-6 border border-sprout-400/30 flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="w-9 h-9 rounded-xl bg-sprout-500 text-soil-900 font-display font-bold flex items-center justify-center">1</span>
+              <span class="text-xs font-bold uppercase tracking-wider text-sprout-400">~15% of Harvest</span>
+            </div>
+            <h3 class="text-xl font-bold text-white">On-Site STEM Tastings</h3>
+            <p class="text-sm text-cream/80 leading-relaxed">
+              Scholars wash hands at our portable wash station, harvest crisp snap peas, cherry tomatoes, and herbs, and run nutrition taste-tests right in the garden.
+            </p>
+          </div>
+          <div class="bg-soil-900/80 rounded-2xl p-4 border border-cream/10">
+            <p class="font-display text-2xl font-bold text-sprout-400"><span id="calc-tasting-lbs">48</span> lbs</p>
+            <p class="text-xs text-cream/75">≈ <span id="calc-tasting-servings">192</span> fresh scholar tasting cups</p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="bg-soil-800/90 rounded-3xl p-6 border border-harvest-500/40 flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="w-9 h-9 rounded-xl bg-harvest-500 text-soil-900 font-display font-bold flex items-center justify-center">2</span>
+              <span class="text-xs font-bold uppercase tracking-wider text-harvest-400">~40% of Harvest</span>
+            </div>
+            <h3 class="text-xl font-bold text-white">Youth-Led Farm Stand</h3>
+            <p class="text-sm text-cream/80 leading-relaxed">
+              Teen interns and scholars run a weekly 45-minute sliding-scale stand for neighbors—practicing scale weights, customer service, and funding 2028 seeds.
+            </p>
+          </div>
+          <div class="bg-soil-900/80 rounded-2xl p-4 border border-cream/10">
+            <p class="font-display text-2xl font-bold text-harvest-400"><span id="calc-stand-lbs">128</span> lbs</p>
+            <p class="text-xs text-cream/75">≈ <span id="calc-stand-bags">64</span> neighbor bags • ~$<span id="calc-stand-rev">320</span> revolving seed fund</p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="bg-soil-800/90 rounded-3xl p-6 border border-cedar-400/40 flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="w-9 h-9 rounded-xl bg-cedar-500 text-white font-display font-bold flex items-center justify-center">3</span>
+              <span class="text-xs font-bold uppercase tracking-wider text-cedar-400">~45% + All Unsold</span>
+            </div>
+            <h3 class="text-xl font-bold text-white">Same-Day Food Shelf Delivery</h3>
+            <p class="text-sm text-cream/80 leading-relaxed">
+              Every remaining pound goes straight into sanitized food-grade totes and insulated coolers for same-day delivery with scholar-made recipe cards.
+            </p>
+          </div>
+          <div class="bg-soil-900/80 rounded-2xl p-4 border border-cream/10">
+            <p class="font-display text-2xl font-bold text-cedar-400"><span id="calc-pantry-lbs">144</span> lbs</p>
+            <p class="text-xs text-cream/75">≈ <span id="calc-pantry-meals">120</span> fresh family produce servings donated</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ORGANIZATION, HOST-SITE & SPONSOR HUB -->
+  <section id="partner-hub" class="py-16 sm:py-24 botanical-grid">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10">
+      <div class="max-w-3xl">
+        <span class="inline-block px-3 py-1 rounded-full bg-cedar-100 text-cedar-600 text-xs font-bold uppercase tracking-wider mb-3">
+          For Local Businesses, Host Sites, Food Shelves & Foundations
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-soil-900">Get Your Organization Involved</h2>
+        <p class="mt-3 text-soil-800/85 text-base sm:text-lg">
+          Whether you want your business name mounted on a neighborhood cedar bed, want to host a turnkey STEM garden at your school or church, or want to receive weekly produce deliveries, choose your partnership pathway below.
+        </p>
+      </div>
+
+      <!-- Pathway Tab Buttons -->
+      <div class="flex flex-wrap gap-2.5 border-b border-soil-900/15 pb-4" role="tablist">
+        <button type="button" onclick="switchPartnerTab('sponsors')" id="tab-sponsors" class="partner-tab px-5 py-3 rounded-2xl bg-soil-900 text-white font-bold text-sm shadow-sm transition-all">
+          1. Local Business Sponsors
+        </button>
+        <button type="button" onclick="switchPartnerTab('hosts')" id="tab-hosts" class="partner-tab px-5 py-3 rounded-2xl bg-white text-soil-900 border border-soil-900/15 font-bold text-sm hover:border-soil-900/40 transition-all">
+          2. Host Sites (Schools & Churches)
+        </button>
+        <button type="button" onclick="switchPartnerTab('foundations')" id="tab-foundations" class="partner-tab px-5 py-3 rounded-2xl bg-white text-soil-900 border border-soil-900/15 font-bold text-sm hover:border-soil-900/40 transition-all">
+          3. Food Shelves & Foundations
+        </button>
+      </div>
+
+      <!-- TAB A: LOCAL BUSINESS & COMMUNITY SPONSORS -->
+      <div id="panel-sponsors" class="partner-panel space-y-8">
+        <!-- Capital Stack Progress Bar -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-md border border-soil-900/10 space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-sprout-600">2027 Community & Business Build Bucket</span>
+              <h3 class="text-xl font-bold text-soil-900">Help Fund Our 8 Cedar Beds, Drip Labs & Tools</h3>
+            </div>
+            <div class="text-left sm:text-right">
+              <span class="font-display text-2xl font-bold text-soil-900">$1,200</span>
+              <span class="text-sm text-soil-800/75 font-medium"> pledged of <strong>$3,575</strong> goal</span>
+            </div>
+          </div>
+
+          <div class="w-full h-4 rounded-full bg-cream overflow-hidden border border-soil-900/10">
+            <div class="h-full bg-gradient-to-r from-sprout-500 to-harvest-500 rounded-full" style="width: 34%"></div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-soil-800/80">
+            <span>Part of our <strong>$13,740</strong> two-site capital stack (leveraged with foundation grants & Step Up youth wages).</span>
+            <span class="font-semibold text-cedar-600">In-kind lumber, soil & hardware donations welcome!</span>
+          </div>
+        </div>
+
+        <!-- Live Cedar Bed Plaque Customizer + Tier Cards -->
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <!-- Left 7 Cols: Tier Cards -->
+          <div class="lg:col-span-7 grid sm:grid-cols-2 gap-4">
+            <!-- Tier 1 -->
+            <div class="bg-white rounded-3xl p-5 border-2 border-cedar-500 shadow-md flex flex-col justify-between space-y-4">
+              <div>
+                <div class="flex items-center justify-between">
+                  <span class="px-2.5 py-1 rounded-lg bg-cedar-100 text-cedar-600 text-xs font-bold">Most Popular • 8 Slots</span>
+                  <span class="font-display text-2xl font-bold text-soil-900">$500</span>
+                </div>
+                <h4 class="text-lg font-bold text-soil-900 mt-2">Garden Bed Sponsor</h4>
+                <p class="text-xs text-soil-800/80 mt-1 leading-relaxed">
+                  Builds, fills with UMN-tested organic soil, and plants one 4'×8' cedar bed. Includes a <strong>custom plaque mounted directly on your bed</strong>.
+                </p>
+              </div>
+              <button onclick="openModal('sponsor', 'Garden Bed Sponsor ($500)')" class="w-full py-2.5 px-4 rounded-xl bg-cedar-500 hover:bg-cedar-600 text-white font-bold text-xs transition-all">
+                Sponsor a Cedar Bed ($500)
+              </button>
+            </div>
+
+            <!-- Tier 2 -->
+            <div class="bg-white rounded-3xl p-5 border border-soil-900/15 shadow-sm flex flex-col justify-between space-y-4">
+              <div>
+                <div class="flex items-center justify-between">
+                  <span class="px-2.5 py-1 rounded-lg bg-sprout-100 text-sprout-600 text-xs font-bold">2 Slots</span>
+                  <span class="font-display text-2xl font-bold text-soil-900">$350</span>
+                </div>
+                <h4 class="text-lg font-bold text-soil-900 mt-2">Water & Worm Lab Sponsor</h4>
+                <p class="text-xs text-soil-800/80 mt-1 leading-relaxed">
+                  Funds one site's 55-gal rain-barrel drip irrigation kit, water test strips, and red-wiggler worm tower + <strong>STEM station signage</strong>.
+                </p>
+              </div>
+              <button onclick="openModal('sponsor', 'Water & Worm Lab Sponsor ($350)')" class="w-full py-2.5 px-4 rounded-xl bg-soil-900 hover:bg-soil-800 text-white font-bold text-xs transition-all">
+                Sponsor Water & Worm Lab ($350)
+              </button>
+            </div>
+
+            <!-- Tier 3 -->
+            <div class="bg-white rounded-3xl p-5 border border-soil-900/15 shadow-sm flex flex-col justify-between space-y-4">
+              <div>
+                <div class="flex items-center justify-between">
+                  <span class="px-2.5 py-1 rounded-lg bg-harvest-100 text-soil-900 text-xs font-bold">4 Slots</span>
+                  <span class="font-display text-2xl font-bold text-soil-900">$200</span>
+                </div>
+                <h4 class="text-lg font-bold text-soil-900 mt-2">Harvest Crew Sponsor</h4>
+                <p class="text-xs text-soil-800/80 mt-1 leading-relaxed">
+                  Outfits scholars with youth gloves, NSF food-grade harvest totes, digital scales, and <strong>your logo on pantry recipe cards</strong>.
+                </p>
+              </div>
+              <button onclick="openModal('sponsor', 'Harvest Crew Sponsor ($200)')" class="w-full py-2.5 px-4 rounded-xl bg-soil-900 hover:bg-soil-800 text-white font-bold text-xs transition-all">
+                Sponsor Harvest Crew ($200)
+              </button>
+            </div>
+
+            <!-- Tier 4 -->
+            <div class="bg-white rounded-3xl p-5 border border-soil-900/15 shadow-sm flex flex-col justify-between space-y-4">
+              <div>
+                <div class="flex items-center justify-between">
+                  <span class="px-2.5 py-1 rounded-lg bg-soil-100 text-soil-800 text-xs font-bold">Full Site / Neighbor</span>
+                  <span class="font-display text-xl font-bold text-soil-900">$1,800 / $10</span>
+                </div>
+                <h4 class="text-lg font-bold text-soil-900 mt-2">Site Bundle or Square Foot</h4>
+                <p class="text-xs text-soil-800/80 mt-1 leading-relaxed">
+                  Sponsor all 4 beds at one site (<strong>$1,800</strong>) or sponsor <strong>1 sq ft ($10)</strong> for a free produce bag voucher at our summer stand.
+                </p>
+              </div>
+              <button onclick="openModal('sponsor', 'Site Bundle ($1,800) / Square Foot ($10)')" class="w-full py-2.5 px-4 rounded-xl bg-harvest-500 hover:bg-harvest-400 text-soil-900 font-bold text-xs transition-all">
+                Choose Bundle or Sq Ft
+              </button>
+            </div>
+          </div>
+
+          <!-- Right 5 Cols: Interactive Cedar Plaque Previewer -->
+          <div class="lg:col-span-5 bg-white rounded-3xl p-6 shadow-md border border-soil-900/10 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-wider text-cedar-600">Live Plaque Preview</span>
+              <span class="text-xs text-soil-800/70">Included with $500 Bed Tier</span>
+            </div>
+            <h4 class="text-lg font-bold text-soil-900">See Your Name on a Raised Bed</h4>
+            <input
+              type="text"
+              id="plaque-input"
+              maxlength="34"
+              placeholder="Type your business or family name..."
+              oninput="updatePlaquePreview(this.value)"
+              class="w-full px-4 py-3 rounded-xl border border-soil-900/20 bg-cream text-soil-900 text-sm font-medium focus:outline-none focus:border-cedar-500"
+            />
+
+            <!-- Simulated Cedar Plank Graphic -->
+            <div class="cedar-grain rounded-2xl p-6 shadow-inner border-4 border-cedar-600 text-center relative">
+              <!-- Corner Brass Screws -->
+              <span class="w-2.5 h-2.5 rounded-full bg-harvest-400 border border-soil-900/40 absolute top-2.5 left-2.5"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-harvest-400 border border-soil-900/40 absolute top-2.5 right-2.5"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-harvest-400 border border-soil-900/40 absolute bottom-2.5 left-2.5"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-harvest-400 border border-soil-900/40 absolute bottom-2.5 right-2.5"></span>
+
+              <div class="bg-soil-900/90 text-cream rounded-xl py-4 px-4 border border-harvest-500/40 space-y-1">
+                <p class="text-[10px] uppercase tracking-widest text-harvest-400 font-bold">2027 Garden Bed Sponsor</p>
+                <p id="plaque-display" class="font-display text-xl sm:text-2xl font-bold text-white truncate">
+                  Your Business Name Here
+                </p>
+                <p class="text-[11px] text-sprout-400 font-medium">The Soil Squad • Minneapolis, MN</p>
+              </div>
+            </div>
+
+            <p class="text-xs text-soil-800/75">
+              All sponsorships are tax-deductible via our 501(c)(3) fiscal sponsor and include an end-of-season harvest weight & photo impact report.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB B: HOST SITES (SCHOOLS, CHURCHES, COMMUNITY CENTERS) -->
+      <div id="panel-hosts" class="partner-panel hidden">
+        <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-md border border-soil-900/10 grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-5">
+            <span class="inline-block px-3 py-1 rounded-full bg-sprout-100 text-sprout-600 text-xs font-bold uppercase tracking-wider">
+              $0 Cost to Host Sites • Turnkey Youth STEM Program
+            </span>
+            <h3 class="text-2xl sm:text-3xl font-bold text-soil-900">Host a Soil Squad Site at Your School, Church, or Center</h3>
+            <p class="text-sm sm:text-base text-soil-800/85 leading-relaxed">
+              We fund, build, staff, and maintain four 4'×8' raised cedar garden beds on your property—bringing free out-of-school STEM programming and a weekly neighborhood farm stand right to your families.
+            </p>
+
+            <div class="grid sm:grid-cols-2 gap-4 pt-2">
+              <div class="bg-cream rounded-2xl p-4 border border-soil-900/10 space-y-2">
+                <p class="text-xs font-bold uppercase tracking-wider text-sprout-600">What We Bring ($6,750+ Value)</p>
+                <ul class="text-xs text-soil-900 space-y-1.5 font-medium">
+                  <li>✓ Four 4'×8' untreated cedar beds & organic soil</li>
+                  <li>✓ UMN Soil Lab fertility & lead safety testing</li>
+                  <li>✓ 2 adult STEM educators + 2 paid teen interns</li>
+                  <li>✓ Full winterization & neat site upkeep</li>
+                </ul>
+              </div>
+              <div class="bg-cream rounded-2xl p-4 border border-soil-900/10 space-y-2">
+                <p class="text-xs font-bold uppercase tracking-wider text-cedar-600">3 Simple In-Kind Host Asks</p>
+                <ul class="text-xs text-soil-900 space-y-1.5 font-medium">
+                  <li>1. ~250 sq ft sunlit outdoor space + weekly table spot</li>
+                  <li>2. Access to an outdoor water spigot</li>
+                  <li>3. Indoor closet for tools + facility umbrella coverage</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-soil-900 text-cream rounded-3xl p-6 sm:p-7 space-y-4">
+            <h4 class="text-xl font-bold text-white">Book a 15-Minute Site Walk</h4>
+            <p class="text-xs text-cream/80 leading-relaxed">
+              We are finalizing our two 2027 Minneapolis host sites now. Let's walk your yard or courtyard together and check sunlight and spigot access.
+            </p>
+            <button onclick="openModal('host')" class="w-full py-3.5 px-5 rounded-2xl bg-harvest-500 hover:bg-harvest-400 text-soil-900 font-bold text-sm transition-all">
+              Request a Host-Site Walk →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB C: FOOD SHELVES & FOUNDATIONS -->
+      <div id="panel-foundations" class="partner-panel hidden">
+        <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-md border border-soil-900/10 grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full bg-harvest-100 text-soil-900 text-xs font-bold uppercase tracking-wider">
+              Institutional & Philanthropic Partnerships
+            </span>
+            <h3 class="text-2xl sm:text-3xl font-bold text-soil-900">Food Shelf Receiving Partners & Grantmakers</h3>
+            <p class="text-sm sm:text-base text-soil-800/85 leading-relaxed">
+              Our two-site launch operates on a transparent <strong>$13,740 capital stack</strong> that blends youth workforce development (Minneapolis Step Up wage leverage at $17.02/hr), UMN soil lead safety, and verified food-shelf distribution.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4 pt-2">
+              <div class="p-4 rounded-2xl bg-cream border border-soil-900/10">
+                <p class="font-bold text-sm text-soil-900">For Minneapolis Food Shelves</p>
+                <p class="text-xs text-soil-800/80 mt-1">Weekly same-day insulated delivery of whole, field-fresh produce paired with scholar-made recipe cards and weight logs.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-cream border border-soil-900/10">
+                <p class="font-bold text-sm text-soil-900">For Youth & Food Foundations</p>
+                <p class="text-xs text-soil-800/80 mt-1">57.5% of our budget is already leveraged via host-site in-kind matches, business bed sponsors, and teen wage subsidies.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-soil-900 text-cream rounded-3xl p-6 sm:p-7 space-y-4">
+            <h4 class="text-xl font-bold text-white">Connect With Program Leadership</h4>
+            <p class="text-xs text-cream/80 leading-relaxed">
+              Request our full line-item 2027 budget, signed Host-Site MOU template, or Food-Shelf Delivery Schedule.
+            </p>
+            <div class="space-y-2.5">
+              <button onclick="openModal('partner')" class="w-full py-3.5 px-5 rounded-2xl bg-sprout-500 hover:bg-sprout-400 text-soil-900 font-bold text-sm transition-all">
+                Partner as Food Shelf / Grantor →
+              </button>
+              <button onclick="copySummary()" id="copy-summary-btn" class="w-full py-3 px-4 rounded-2xl bg-soil-800 hover:bg-soil-700 text-cream font-semibold text-xs border border-cream/15 transition-all">
+                Copy 2-Site Grant & Impact Fact Sheet
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-soil-900 text-cream/80 py-12 border-t border-cream/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <div>
+        <p class="font-display text-xl font-bold text-white">The Soil Squad</p>
+        <p class="text-sm text-harvest-400 font-medium">"Protect the dirt, feed the town." • Minneapolis, MN (USDA Zone 4b/5a)</p>
+        <p class="text-xs text-cream/60 mt-1">2027 Spring & Summer Cohort • 501(c)(3) Fiscal Sponsorship Eligible</p>
+      </div>
+      <div class="flex flex-wrap gap-3">
+        <button onclick="openModal('youth')" class="px-4 py-2.5 rounded-xl bg-soil-800 hover:bg-soil-700 text-white text-xs font-bold">
+          Youth Registration
+        </button>
+        <button onclick="openModal('sponsor')" class="px-4 py-2.5 rounded-xl bg-cedar-500 hover:bg-cedar-400 text-white text-xs font-bold">
+          Sponsor a Bed
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 5. INTERACTIVE SIGN-UP & PLEDGE MODAL -->
+  <div id="signup-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-soil-900/15 relative max-h-[92vh] overflow-y-auto">
+      <button onclick="closeModal()" aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-cream hover:bg-soil-100 text-soil-900 flex items-center justify-center font-bold">
+        ✕
+      </button>
+
+      <!-- Form State -->
+      <div id="modal-form-view" class="space-y-5">
+        <div>
+          <span id="modal-badge" class="inline-block px-3 py-1 rounded-full bg-sprout-100 text-sprout-600 text-xs font-bold uppercase tracking-wider">
+            2027 Season Interest
+          </span>
+          <h3 id="modal-title" class="text-2xl font-bold text-soil-900 mt-2">Join The Soil Squad</h3>
+          <p id="modal-subtitle" class="text-xs sm:text-sm text-soil-800/80 mt-1">
+            Reserve a spot for your scholar, apply as a teen intern, or partner with our two Minneapolis sites.
+          </p>
+        </div>
+
+        <form onsubmit="submitInterestForm(event)" class="space-y-4">
+          <div>
+            <label class="block text-xs font-bold text-soil-900 mb-1">I am connecting as a...</label>
+            <select id="form-pathway" class="w-full px-3.5 py-2.5 rounded-xl border border-soil-900/20 bg-cream text-sm font-semibold text-soil-900">
+              <option value="Youth Scholar Family (Grades 3–8)">Youth Scholar Family (Grades 3–8)</option>
+              <option value="Paid Teen Intern Applicant (Ages 14–21)">Paid Teen Intern Applicant (Ages 14–21 • $17.02/hr)</option>
+              <option value="Local Business / Community Sponsor">Local Business / Community Sponsor</option>
+              <option value="Host Site (School, Church, Community Center)">Host Site (School, Church, Community Center)</option>
+              <option value="Food Shelf / Foundation Partner">Food Shelf / Foundation Partner</option>
+            </select>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-soil-900 mb-1">Your Name *</label>
+              <input type="text" id="form-name" required placeholder="First & Last Name" class="w-full px-3.5 py-2.5 rounded-xl border border-soil-900/20 bg-cream text-sm text-soil-900" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-soil-900 mb-1">Organization / School (Optional)</label>
+              <input type="text" id="form-org" placeholder="Business, School, or Pantry" class="w-full px-3.5 py-2.5 rounded-xl border border-soil-900/20 bg-cream text-sm text-soil-900" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-soil-900 mb-1">Email Address *</label>
+              <input type="email" id="form-email" required placeholder="you@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-soil-900/20 bg-cream text-sm text-soil-900" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-soil-900 mb-1">Phone Number</label>
+              <input type="tel" id="form-phone" placeholder="(612) 555-0199" class="w-full px-3.5 py-2.5 rounded-xl border border-soil-900/20 bg-cream text-sm text-soil-900" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-soil-900 mb-1">Selected Tier, Role, or Notes</label>
+            <textarea id="form-notes" rows="2" placeholder="Tell us your neighborhood, sponsorship tier, or scholar's grade..." class="w-full px-3.5 py-2.5 rounded-xl border border-soil-900/20 bg-cream text-sm text-soil-900"></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-3.5 px-5 rounded-2xl bg-soil-900 hover:bg-soil-800 text-harvest-400 font-bold text-sm shadow-lg transition-all">
+            Submit 2027 Interest & Get Next Steps
+          </button>
+        </form>
+      </div>
+
+      <!-- Confirmation State -->
+      <div id="modal-confirm-view" class="hidden space-y-5 text-center py-4">
+        <div class="w-16 h-16 rounded-2xl bg-sprout-100 text-sprout-600 mx-auto flex items-center justify-center text-3xl font-bold">
+          ✓
+        </div>
+        <div class="space-y-2">
+          <h3 class="text-2xl font-bold text-soil-900">You're on the 2027 Squad List!</h3>
+          <p id="confirm-message" class="text-sm text-soil-800/85 leading-relaxed"></p>
+        </div>
+        <div class="bg-cream rounded-2xl p-4 text-left text-xs text-soil-900 space-y-1 border border-soil-900/10">
+          <p class="font-bold uppercase tracking-wider text-cedar-600">Summary Receipt</p>
+          <p id="confirm-details"></p>
+        </div>
+        <button onclick="closeModal()" class="w-full py-3 rounded-2xl bg-soil-900 text-white font-bold text-sm">
+          Back to The Soil Squad
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden px-4 py-3 rounded-2xl bg-soil-900 text-harvest-400 text-xs font-bold shadow-xl border border-harvest-500/30">
+    Copied 2-Site Fact Sheet to clipboard!
+  </div>
+
+  <script>
+    // --- 1. YOUTH ROLE MATCHER DATA & LOGIC ---
+    let currentGrade = 'elem';
+    let currentInterest = 'water';
+
+    const roleMatrix = {
+      elem: {
+        tag: 'Grades 3–5 Track',
+        water: {
+          icon: '💧',
+          title: 'Hydro Field Researcher',
+          buddy: 'Paired with a Grade 6–8 Lead Water Engineer',
+          mission: 'Measure inches of rain collected in the 55-gallon barrel, test water clarity, and check gravity-drip lines before afternoon watering.',
+          skills: ['Rain Catchment', 'Water Conservation', 'Buddy Teamwork']
+        },
+        worms: {
+          icon: '🪱',
+          title: 'Soil & Worm Spotter',
+          buddy: 'Paired with a Grade 6–8 Soil Ecologist',
+          mission: 'Feed fruit/veggie scraps to our red-wiggler worm tower, check bedding moisture, and log ladybugs and pollinators on observation clipboards.',
+          skills: ['Vermicomposting', 'Pollinator ID', 'Soil Health']
+        },
+        stand: {
+          icon: '⚖️',
+          title: 'Harvest & Tasting Steward',
+          buddy: 'Paired with a Grade 6–8 Market Commander',
+          mission: 'Lead handwashing check-ins, help weigh fresh harvest totes on the digital scale, and illustrate colorful recipe cards for food-shelf families.',
+          skills: ['Food Safety', 'Scale Math', 'Recipe Design']
+        },
+        lead: {
+          icon: '🛡️',
+          title: 'Safety & Tool Steward',
+          buddy: 'Paired with a Grade 6–8 Site Commander',
+          mission: 'Run the glove & hand-trowel check-out board, inspect rabbit fencing around the cedar beds, and lead our closing circle cheer.',
+          skills: ['Tool Safety', 'Garden Stewardship', 'Peer Leadership']
+        }
+      },
+      mid: {
+        tag: 'Grades 6–8 Mentor Track',
+        water: {
+          icon: '⚙️',
+          title: 'Lead Water & Build Engineer',
+          buddy: 'Mentors a Grade 3–5 Hydro Field Researcher',
+          mission: 'Assemble cedar bed corner brackets, calibrate gravity-fed drip tape flow rates, and calculate weekly gallons saved via rain barrels.',
+          skills: ['Carpentry Basics', 'Drip Hydraulics', 'Youth Mentorship']
+        },
+        worms: {
+          icon: '🔬',
+          title: 'Lead Soil Ecologist',
+          buddy: 'Mentors a Grade 3–5 Soil & Worm Spotter',
+          mission: 'Run soil pH and NPK nutrient tests, harvest nutrient-rich worm castings ("black gold"), and prep UMN soil lab sample bags.',
+          skills: ['Soil Chemistry', 'Lab Sampling', 'Ecosystem Design']
+        },
+        stand: {
+          icon: '📊',
+          title: 'Farm Stand Commander',
+          buddy: 'Mentors a Grade 3–5 Harvest Steward',
+          mission: 'Manage the sliding-scale neighborhood farm stand ledger, calculate total pounds harvested, and track weekly food-shelf donation weights.',
+          skills: ['Entrepreneurship', 'Inventory Math', 'Customer Service']
+        },
+        lead: {
+          icon: '🧭',
+          title: 'Squad Site Commander',
+          buddy: 'Mentors a Grade 3–5 Safety Steward',
+          mission: 'Co-lead safety briefings with adult educators, coordinate cross-age buddy pairs, and organize insulated coolers for same-day pantry drop-offs.',
+          skills: ['Team Leadership', 'Logistics', 'Civic Action']
+        }
+      },
+      teen: {
+        tag: 'Ages 14–21 • Paid Internship ($17.02/hr)',
+        water: {
+          icon: '🛠️',
+          title: 'Junior Infrastructure Lead',
+          buddy: 'Paid 24 hrs/mo • 2027 Mpls Min Wage ($17.02/hr)',
+          mission: 'Supervise raised-bed builds, troubleshoot spigot splitters and drip timers, and coach middle school engineers on safe tool handling.',
+          skills: ['Paid Workforce Exp', 'Site Operations', 'Coaching']
+        },
+        worms: {
+          icon: '🧪',
+          title: 'Junior Agro-Ecology Lead',
+          buddy: 'Paid 24 hrs/mo • 2027 Mpls Min Wage ($17.02/hr)',
+          mission: 'Oversee multi-tier vermicompost bins across both sites, lead small-group STEM experiments, and track Zone 4b crop rotation logs.',
+          skills: ['Paid Workforce Exp', 'Urban Agro-Ecology', 'Data Tracking']
+        },
+        stand: {
+          icon: '🏪',
+          title: 'Farm Stand Market Manager',
+          buddy: 'Paid 24 hrs/mo • 2027 Mpls Min Wage ($17.02/hr)',
+          mission: 'Run weekly 45-minute community farm-stand sales, manage the cash box/QR donations, and verify signed weight receipts at food shelf partners.',
+          skills: ['Retail & POS', 'Community Outreach', 'Zero-Waste Ops']
+        },
+        lead: {
+          icon: '🌟',
+          title: 'Assistant Program Coordinator',
+          buddy: 'Paid 24 hrs/mo • 2027 Mpls Min Wage ($17.02/hr)',
+          mission: 'Partner directly with adult educators to manage attendance, allergy/handwashing compliance, and family communication across 16 weeks.',
+          skills: ['Youth Facilitation', 'Program Ops', 'Public Speaking']
+        }
+      }
+    };
+
+    function selectGrade(grade) {
+      currentGrade = grade;
+      document.querySelectorAll('.grade-btn').forEach(btn => {
+        const isSelected = btn.dataset.grade === grade;
+        btn.className = isSelected
+          ? 'grade-btn px-3 py-3 rounded-2xl border-2 border-soil-900 bg-soil-900 text-white font-bold text-xs sm:text-sm transition-all'
+          : 'grade-btn px-3 py-3 rounded-2xl border-2 border-soil-900/15 bg-cream text-soil-900 font-bold text-xs sm:text-sm hover:border-soil-900/40 transition-all';
+      });
+      renderRoleCard();
+    }
+
+    function selectInterest(interest) {
+      currentInterest = interest;
+      document.querySelectorAll('.interest-btn').forEach(btn => {
+        const isSelected = btn.dataset.interest === interest;
+        btn.className = isSelected
+          ? 'interest-btn text-left p-4 rounded-2xl border-2 border-sprout-500 bg-sprout-100/70 transition-all'
+          : 'interest-btn text-left p-4 rounded-2xl border-2 border-soil-900/10 bg-cream/60 hover:border-soil-900/30 transition-all';
+      });
+      renderRoleCard();
+    }
+
+    function renderRoleCard() {
+      const group = roleMatrix[currentGrade];
+      const role = group[currentInterest];
+      document.getElementById('role-grade-tag').textContent = group.tag;
+      document.getElementById('role-icon').textContent = role.icon;
+      document.getElementById('role-title').textContent = role.title;
+      document.getElementById('role-buddy').textContent = role.buddy;
+      document.getElementById('role-mission').textContent = role.mission;
+
+      const skillsContainer = document.getElementById('role-skills');
+      skillsContainer.innerHTML = role.skills
+        .map(s => `<span class="px-2.5 py-1 rounded-lg bg-soil-800 text-xs font-medium text-sprout-400">${s}</span>`)
+        .join('');
+
+      const ctaBtn = document.getElementById('role-cta-btn');
+      ctaBtn.textContent = currentGrade === 'teen'
+        ? 'Apply for Paid Teen Internship ($17.02/hr) →'
+        : 'Save My Scholar Spot for 2027 →';
+      ctaBtn.onclick = () => openModal(currentGrade === 'teen' ? 'teen' : 'youth', role.title);
+    }
+
+    // --- 2. 16-WEEK ADVENTURE TIMELINE ---
+    const timelineData = {
+      spring: [
+        { wks: 'Weeks 1–2', title: 'Soil Safety & Crew Launch', desc: 'Form cross-age buddy pairs, collect UMN soil fertility & lead samples, and master tool & handwashing safety.' },
+        { wks: 'Weeks 3–4', title: 'Cedar Bed & Drip Build', desc: 'Construct four 4\'×8\' untreated cedar beds per site, fill with organic soil mix, and install 55-gal rain barrels.' },
+        { wks: 'Weeks 5–6', title: 'Worm Labs & Cold-Hardy Seeds', desc: 'Launch red-wiggler vermicompost bins and plant Zone 4b spinach, radishes, peas, and kale.' },
+        { wks: 'Weeks 7–8', title: 'Warm-Season Planting & Fencing', desc: 'Transplant tomatoes, peppers, and bush beans after frost; install 24" rabbit barriers and sponsor plaques.' }
+      ],
+      summer: [
+        { wks: 'Weeks 9–10', title: 'Pollinator & Weather Watch', desc: 'Track beneficial insects, log rain-barrel catchment data, and harvest early greens for scholar taste tests.' },
+        { wks: 'Weeks 11–12', title: 'Farm Stand Grand Opening', desc: 'Launch weekly 45-minute sliding-scale neighborhood stands and begin same-day food-shelf deliveries.' },
+        { wks: 'Weeks 13–14', title: 'Peak Summer Harvest & Recipes', desc: 'Weigh peak tomato, cucumber, and bean harvests; print bilingual scholar recipe cards for pantry guests.' },
+        { wks: 'Weeks 15–16', title: '300+ lb Celebration & Winterize', desc: 'Tally full-season harvest receipts, host community tasting celebration, and winterize beds for 2028.' }
+      ]
+    };
+
+    function toggleSeason(season) {
+      const btnSpring = document.getElementById('btn-spring');
+      const btnSummer = document.getElementById('btn-summer');
+      if (season === 'spring') {
+        btnSpring.className = 'px-4 py-2 rounded-xl bg-soil-900 text-white font-bold text-xs sm:text-sm transition-all';
+        btnSummer.className = 'px-4 py-2 rounded-xl text-soil-800 font-bold text-xs sm:text-sm hover:text-soil-900 transition-all';
+      } else {
+        btnSummer.className = 'px-4 py-2 rounded-xl bg-soil-900 text-white font-bold text-xs sm:text-sm transition-all';
+        btnSpring.className = 'px-4 py-2 rounded-xl text-soil-800 font-bold text-xs sm:text-sm hover:text-soil-900 transition-all';
+      }
+
+      const grid = document.getElementById('timeline-grid');
+      grid.innerHTML = timelineData[season]
+        .map(item => `
+          <div class="p-4 rounded-2xl bg-cream border border-soil-900/10 space-y-2">
+            <span class="inline-block px-2.5 py-0.5 rounded-lg bg-harvest-100 text-cedar-600 text-xs font-bold">${item.wks}</span>
+            <h4 class="font-bold text-soil-900 text-base">${item.title}</h4>
+            <p class="text-xs text-soil-800/80 leading-relaxed">${item.desc}</p>
+          </div>
+        `)
+        .join('');
+    }
+
+    // --- 3. ZERO-WASTE HARVEST LOOP CALCULATOR ---
+    function updateHarvestLoop(val) {
+      const total = parseInt(val, 10);
+      const tastingLbs = Math.round(total * 0.15);
+      const standLbs = Math.round(total * 0.40);
+      const pantryLbs = total - tastingLbs - standLbs;
+
+      document.getElementById('harvest-lbs-display').textContent = total;
+      document.getElementById('calc-tasting-lbs').textContent = tastingLbs;
+      document.getElementById('calc-tasting-servings').textContent = tastingLbs * 4;
+
+      document.getElementById('calc-stand-lbs').textContent = standLbs;
+      document.getElementById('calc-stand-bags').textContent = Math.round(standLbs / 2);
+      document.getElementById('calc-stand-rev').textContent = Math.round(standLbs * 2.5);
+
+      document.getElementById('calc-pantry-lbs').textContent = pantryLbs;
+      document.getElementById('calc-pantry-meals').textContent = Math.round(pantryLbs * 0.85);
+    }
+
+    // --- 4. PARTNER HUB TABS & PLAQUE PREVIEW ---
+    function switchPartnerTab(tabName) {
+      document.querySelectorAll('.partner-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById(`panel-${tabName}`).classList.remove('hidden');
+
+      document.querySelectorAll('.partner-tab').forEach(btn => {
+        btn.className = 'partner-tab px-5 py-3 rounded-2xl bg-white text-soil-900 border border-soil-900/15 font-bold text-sm hover:border-soil-900/40 transition-all';
+      });
+      document.getElementById(`tab-${tabName}`).className = 'partner-tab px-5 py-3 rounded-2xl bg-soil-900 text-white font-bold text-sm shadow-sm transition-all';
+    }
+
+    function updatePlaquePreview(text) {
+      const cleaned = text.trim();
+      document.getElementById('plaque-display').textContent = cleaned || 'Your Business Name Here';
+    }
+
+    // --- 5. MODAL & CLIPBOARD ACTIONS ---
+    function openModal(type, detail = '') {
+      const modal = document.getElementById('signup-modal');
+      const formView = document.getElementById('modal-form-view');
+      const confirmView = document.getElementById('modal-confirm-view');
+      const pathwaySelect = document.getElementById('form-pathway');
+      const notesInput = document.getElementById('form-notes');
+
+      formView.classList.remove('hidden');
+      confirmView.classList.add('hidden');
+
+      if (type === 'youth') {
+        pathwaySelect.value = 'Youth Scholar Family (Grades 3–8)';
+        document.getElementById('modal-title').textContent = 'Save a 2027 Scholar Spot';
+        notesInput.value = detail ? `Matched Role: ${detail}` : '';
+      } else if (type === 'teen') {
+        pathwaySelect.value = 'Paid Teen Intern Applicant (Ages 14–21)';
+        document.getElementById('modal-title').textContent = 'Paid Teen Internship Interest';
+        notesInput.value = detail ? `Interested Track: ${detail}` : '';
+      } else if (type === 'sponsor') {
+        pathwaySelect.value = 'Local Business / Community Sponsor';
+        document.getElementById('modal-title').textContent = 'Sponsor The Soil Squad';
+        const plaqueVal = document.getElementById('plaque-input').value.trim();
+        notesInput.value = [detail, plaqueVal ? `Plaque Name: ${plaqueVal}` : ''].filter(Boolean).join(' • ');
+      } else if (type === 'host') {
+        pathwaySelect.value = 'Host Site (School, Church, Community Center)';
+        document.getElementById('modal-title').textContent = 'Request a Host-Site Walk';
+        notesInput.value = '';
+      } else if (type === 'partner') {
+        pathwaySelect.value = 'Food Shelf / Foundation Partner';
+        document.getElementById('modal-title').textContent = 'Food Shelf / Grantor Inquiry';
+        notesInput.value = '';
+      } else {
+        document.getElementById('modal-title').textContent = 'Join The Soil Squad (2027)';
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('signup-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function submitInterestForm(e) {
+      e.preventDefault();
+      const pathway = document.getElementById('form-pathway').value;
+      const name = document.getElementById('form-name').value;
+      const org = document.getElementById('form-org').value;
+      const email = document.getElementById('form-email').value;
+      const notes = document.getElementById('form-notes').value;
+
+      document.getElementById('modal-form-view').classList.add('hidden');
+      document.getElementById('modal-confirm-view').classList.remove('hidden');
+
+      document.getElementById('confirm-message').textContent =
+        `Thank you, ${name}! We have logged your 2027 interest under "${pathway}" and will follow up at ${email} within 2 business days.`;
+      document.getElementById('confirm-details').innerHTML =
+        `<strong>Pathway:</strong> ${pathway}<br/>` +
+        (org ? `<strong>Organization:</strong> ${org}<br/>` : '') +
+        (notes ? `<strong>Notes:</strong> ${notes}` : '');
+    }
+
+    function copySummary() {
+      const summaryText =
+        `THE SOIL SQUAD — 2027 MINNEAPOLIS 2-SITE IMPACT SUMMARY\n` +
+        `Tagline: "Protect the dirt, feed the town."\n` +
+        `• Reach: 30–40 Youth Scholars (Grades 3–8) + 2 Paid Youth Interns ($17.02/hr, 24 hrs/mo) across 2 Minneapolis sites (16 weeks: April–August 2027).\n` +
+        `• Zero-Waste Harvest: 300+ lbs of fresh produce grown in UMN lead-tested organic raised beds (15% on-site STEM tastings, 40% youth-led sliding-scale farm stand, 45% same-day food shelf donations).\n` +
+        `• Budget Leverage: $13,740 total 2-site budget ($3,575 local business sponsors, $3,627 Step Up youth wage subsidy, $5,838 foundation grants, $700 community drive + ~$1,600 host-site in-kind match).`;
+
+      const tempArea = document.createElement('textarea');
+      tempArea.value = summaryText;
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempArea);
+
+      const toast = document.getElementById('toast');
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3000);
+    }
+
+    // Initialize interactive sections on load
+    window.addEventListener('DOMContentLoaded', () => {
+      renderRoleCard();
+      toggleSeason('spring');
+      updateHarvestLoop(320);
+    });
+  </script>
+</body>
+</html>
